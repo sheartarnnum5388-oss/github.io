@@ -1,20 +1,71 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy Policy</title><link rel="stylesheet" href="style.css"></head><body><div class="wrap">
-<h1>Privacy Policy</h1><p class="muted">Last updated: <span id="date"></span></p>
-<p>This privacy policy applies to the Android apps (<b class="apps">our apps</b>) made by <b class="dev">the developer</b> ("we"). Our apps are free games.</p>
-<h2>Information we collect</h2>
-<p>We do not ask for your name, email, phone number or any account. Your game progress (levels, coins, settings) is saved only on your device.</p>
-<h2>Advertising (Google AdMob)</h2>
-<p>Our apps show ads from Google AdMob. Google may collect and use information such as your device's advertising ID, IP address, approximate location, device information and how you interact with ads, to show ads, measure them and prevent fraud. Learn more: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. You can reset or delete your advertising ID or opt out of personalised ads in your Android settings (Settings &gt; Google &gt; Ads / Privacy &gt; Ads). Users in the EEA, UK and Switzerland are asked for consent before personalised ads are shown.</p>
-<h2>Third-party services</h2><ul><li><a href="https://policies.google.com/privacy">Google Play Services</a></li><li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li></ul>
-<h2>Children</h2><p>Our apps are not directed at children under 13, and we do not knowingly collect personal information from children.</p>
-<h2>Data deletion</h2><p>All game data is stored on your device. Uninstalling the app deletes it. For any question, email us and we will reply.</p>
-<h2>Changes</h2><p>We may update this policy. Changes are posted on this page.</p>
-<h2>Contact</h2><p>Email: <a class="mail" href="#">email</a></p>
-<p><a href="index.html">Back</a></p></div>
-<script>
-document.getElementById('date').textContent=new Date(document.lastModified).toISOString().slice(0,10);
-fetch('site.json').then(r=>r.json()).then(s=>{document.querySelectorAll('.dev').forEach(e=>e.textContent=s.developerName);
-document.querySelectorAll('.apps').forEach(e=>e.textContent=s.apps.map(a=>a.name).join(', '));
-document.querySelectorAll('.mail').forEach(e=>{e.textContent=s.email;e.href='mailto:'+s.email})});
-</script></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy - Tile Park: Cozy Puzzles</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #222;
+  line-height: 1.7;
+  padding: 20px;
+}
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+}
+h1, h2 { color: #3656a5; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Privacy Policy</h1>
+<p><b>Game:</b> Tile Park: Cozy Puzzles</p>
+<p><b>Last Updated:</b> December 17, 2026</p>
+
+<p>This Privacy Policy explains how Tile Park: Cozy Puzzles handles information when you use our mobile game.</p>
+
+<h2>1. Information We Collect</h2>
+<p>Our game may store gameplay information on your device, such as completed levels, coins, achievements and game settings.</p>
+
+<h2>2. Advertising</h2>
+<p>Our game uses Google AdMob to display advertisements. Google and its advertising partners may collect information such as device identifiers, IP address, advertising interactions and diagnostic information to provide and measure advertisements.</p>
+
+<p>For more information, please visit:</p>
+<p><a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
+<p><a href="https://support.google.com/admob/">Google AdMob Help</a></p>
+
+<h2>3. Data Storage</h2>
+<p>Game progress and settings may be stored locally on your device. Clearing app data or uninstalling the game may remove this information.</p>
+
+<h2>4. Internet Connection</h2>
+<p>The main puzzle gameplay may work offline. Internet access may be used for advertisements and other online services.</p>
+
+<h2>5. Children's Privacy</h2>
+<p>We do not knowingly collect personal information directly from children. Advertising and data practices will follow applicable privacy requirements and age-related settings.</p>
+
+<h2>6. Data Security</h2>
+<p>We take reasonable measures to protect information associated with our game. However, no method of electronic storage or transmission is completely secure.</p>
+
+<h2>7. Third-Party Services</h2>
+<p>Third-party services such as Google AdMob may process information according to their own privacy policies.</p>
+
+<h2>8. Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time. Any changes will be published on this page.</p>
+
+<h2>9. Contact Us</h2>
+<p>If you have questions about this Privacy Policy, contact us:</p>
+<p><b>Game Name:</b> Tile Park: Cozy Puzzles</p>
+<p><b>Developer:</b> moizali</p>
+<p><b>Email:</b> sheartarnnum5388@gmail.com</p>
+
+</div>
+</body>
+</html>
